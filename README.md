@@ -11,6 +11,10 @@
 Python 3.10 이상과 Git만 있으면 됩니다. 따로 설치할 패키지는 없습니다.
 
 ```bash
+mkdir -p ~/codyssey/본과정 && cd ~/codyssey/본과정
+```
+
+```bash
 git clone https://github.com/ilililililil4319/AI-SW3-3.git
 ```
 
@@ -37,11 +41,11 @@ git add .
 ```
 
 ```bash
-python3 ~/codyssey/AI-SW3-3/main.py commit --why "왜 바꿨는지 한 문장"
+python3 ~/codyssey/본과정/AI-SW3-3/main.py commit --why "왜 바꿨는지 한 문장"
 ```
 
 ```bash
-python3 ~/codyssey/AI-SW3-3/main.py pr --why "왜 바꿨는지 한 문장"
+python3 ~/codyssey/본과정/AI-SW3-3/main.py pr --why "왜 바꿨는지 한 문장"
 ```
 
 | 명령 | 읽는 변경 |
